@@ -1,0 +1,39 @@
+{
+  "format": 1,
+  "game": "zerohour",
+  "release": "2026.12.0-mac.1",
+  "files": [
+    {
+      "path": "LICENSE-GPL3.txt",
+      "sha256": "aafe9ca8ad6448657385769ce5b3259eff9ef81890356734a63151f9fb4ba4b2",
+      "size": 37351
+    },
+    {
+      "path": "SDL3-LICENSE.txt",
+      "sha256": "1c040b8271b37e5076359f8fd54240e371114112924d2df81ef87c7d6a1dfdfd",
+      "size": 884
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "sha256": "8ba3c558677a90992c00cc1e3db65f8ffd9cdce0318bbe9b089e2d707d75b035",
+      "size": 189817
+    },
+    {
+      "path": "data/genonline_zerohour@2026.12.0.gpk",
+      "sha256": "825c01c2be88c67cf49ffdb9a246cc5859d383a9f37be80a4320ffec553c4ed1",
+      "size": 17973767
+    },
+    {
+      "path": "genonline_zerohour",
+      "sha256": "6ad086ab1c3cf96acb6e516a9c8bbc02aa4799693666ab2536694aeb9dd5e03c",
+      "size": 40596128,
+      "executable": true
+    },
+    {
+      "path": "libSDL3.0.dylib",
+      "sha256": "d65067a9d65c1fcf2da067491331bcbbf565f54587a3e84b779484ffa8a8fdea",
+      "size": 3283328,
+      "executable": true
+    }
+  ]
+}
