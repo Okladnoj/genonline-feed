@@ -1,0 +1,222 @@
+{
+  "format": 1,
+  "game": "zerohour",
+  "release": "2026.12.0-mac.3",
+  "files": [
+    {
+      "path": "EasyAntiCheat/Certificates/base.bin",
+      "sha256": "705d7f2f8b3cde3eab28e5157c8258150694f6ebe492fac0d979fa8b612afdd4",
+      "size": 3615
+    },
+    {
+      "path": "EasyAntiCheat/Certificates/base.cer",
+      "sha256": "6ef7bb91003623b1348952ae874343a19e4431cc69795d97929c969013836b26",
+      "size": 1165
+    },
+    {
+      "path": "EasyAntiCheat/Certificates/runtime.conf",
+      "sha256": "4c0a46e4d29216f45217c51be1507cb91861f14c68093a955f4532495fe08756",
+      "size": 1108
+    },
+    {
+      "path": "EasyAntiCheat/Licenses/Apache-2.0.txt",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "size": 11358
+    },
+    {
+      "path": "EasyAntiCheat/Licenses/Licenses.txt",
+      "sha256": "57bc1ce418156d16961fc3480376cc847d802a675fad99324b72d3506598661d",
+      "size": 9619
+    },
+    {
+      "path": "EasyAntiCheat/Licenses/MIT.txt",
+      "sha256": "13c6984daf1c5f7b590ae96d8882ebad3a560c481d8f0ae177a559b95282e147",
+      "size": 1086
+    },
+    {
+      "path": "EasyAntiCheat/Localization/ar_sa.cfg",
+      "sha256": "6fcc84ae67bec9b42a19a5254c43fda1956c0c3ed0080e5ca9cd5952dd0a8372",
+      "size": 10880
+    },
+    {
+      "path": "EasyAntiCheat/Localization/cs_cz.cfg",
+      "sha256": "29bdf286d196aade42e67135a38f18a2e32bb7eed3cb95917bab8240172e8dee",
+      "size": 9181
+    },
+    {
+      "path": "EasyAntiCheat/Localization/de_de.cfg",
+      "sha256": "f67133f5fba60b443b1de707b29b9a20bd1fb25a9e6abfb269590bafb785e568",
+      "size": 9391
+    },
+    {
+      "path": "EasyAntiCheat/Localization/en_us.cfg",
+      "sha256": "ae11d1637e442685c9fecc25daec21006767606631a3eef99de02baa141c45e6",
+      "size": 8348
+    },
+    {
+      "path": "EasyAntiCheat/Localization/es_ar.cfg",
+      "sha256": "dafe6c988b9606ae16d491f1466e8c1ad2e50c2a792f33fdd4603e259a685090",
+      "size": 9435
+    },
+    {
+      "path": "EasyAntiCheat/Localization/es_es.cfg",
+      "sha256": "bae58a656cbe1b01ec2568c950d51a97ec8cab3140d39495ed890eb625e52b1b",
+      "size": 9651
+    },
+    {
+      "path": "EasyAntiCheat/Localization/fr_fr.cfg",
+      "sha256": "9762c84ffa6c2d49ed09d607823c30c761bbaaf86e4208111531f07a4fe9b8ad",
+      "size": 9398
+    },
+    {
+      "path": "EasyAntiCheat/Localization/id_id.cfg",
+      "sha256": "947b42f9f0c65aa4bd4900ab78d3281b56404fdb0d929923a4d98548aba29336",
+      "size": 8655
+    },
+    {
+      "path": "EasyAntiCheat/Localization/it_it.cfg",
+      "sha256": "acc2753d2b62a7ae7e637eef42d565708d434bfd5841a8495660f7e595d41737",
+      "size": 8971
+    },
+    {
+      "path": "EasyAntiCheat/Localization/ja_ja.cfg",
+      "sha256": "04289874e8c7e717e961b1b3d9e73385d1705fe54a9bfb6b4f57950e330453eb",
+      "size": 11182
+    },
+    {
+      "path": "EasyAntiCheat/Localization/ko_kr.cfg",
+      "sha256": "8b47fc615dd6a8d604798b6a1420bc866412d6a6af07a9a6e29144f61a2566ef",
+      "size": 9839
+    },
+    {
+      "path": "EasyAntiCheat/Localization/nl_nl.cfg",
+      "sha256": "12f059954ae35d8088099abb08969b34da6dc82dbd32ca34310fb1c2d6b22643",
+      "size": 8954
+    },
+    {
+      "path": "EasyAntiCheat/Localization/pl_pl.cfg",
+      "sha256": "b1e03a936945929149c98b4dd093259f1b8fd2a5065e6f4d5e10ee8a409bc880",
+      "size": 9374
+    },
+    {
+      "path": "EasyAntiCheat/Localization/pt_br.cfg",
+      "sha256": "7c8363e7a1a3f5477751e545036d6664f4760952e9621c357609604c5e411ee8",
+      "size": 9234
+    },
+    {
+      "path": "EasyAntiCheat/Localization/ru_ru.cfg",
+      "sha256": "a1e3ee36c0793dade13a3d8b15032b1fef35ba51efe0ff61dc3becd576939273",
+      "size": 12534
+    },
+    {
+      "path": "EasyAntiCheat/Localization/th_th.cfg",
+      "sha256": "7710f624691cddcc66648998b8bb4d1540c1049280c3432d5a66bba0f1c5d1d7",
+      "size": 15576
+    },
+    {
+      "path": "EasyAntiCheat/Localization/tr_tr.cfg",
+      "sha256": "3767564d3e0c6dfff6a8ae1593a43e8b255cb28b81b21897a5c7150b1450d460",
+      "size": 8925
+    },
+    {
+      "path": "EasyAntiCheat/Localization/vi_vn.cfg",
+      "sha256": "720902470630291d99cc6bbbfca02f9eabc918dd5826158a8a4dedac70f77811",
+      "size": 10423
+    },
+    {
+      "path": "EasyAntiCheat/Localization/zh_cn.cfg",
+      "sha256": "a1e299d617e8324d87b1f7aa334785c6de86ad6f24a94b0102cd6770507c58c0",
+      "size": 8126
+    },
+    {
+      "path": "EasyAntiCheat/Localization/zh_tw.cfg",
+      "sha256": "7488faf83c6bad49786290863a7027eaea417af232260fd810ffc2533b77a435",
+      "size": 8092
+    },
+    {
+      "path": "EasyAntiCheat/Settings_genonline_zerohour.json",
+      "sha256": "502b5f36d29bc421a12d3fa65890bcc20d260bb9b73d95987629ddd61be4eb9e",
+      "size": 382
+    },
+    {
+      "path": "EasyAntiCheat/SplashScreen.png",
+      "sha256": "6e4b8683c796555f14e2543ee256131008e22131d4ca07a3c1539afd8074ffcc",
+      "size": 259853
+    },
+    {
+      "path": "LICENSE-GPL3.txt",
+      "sha256": "aafe9ca8ad6448657385769ce5b3259eff9ef81890356734a63151f9fb4ba4b2",
+      "size": 37351
+    },
+    {
+      "path": "SDL3-LICENSE.txt",
+      "sha256": "1c040b8271b37e5076359f8fd54240e371114112924d2df81ef87c7d6a1dfdfd",
+      "size": 884
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "sha256": "8ba3c558677a90992c00cc1e3db65f8ffd9cdce0318bbe9b089e2d707d75b035",
+      "size": 189817
+    },
+    {
+      "path": "data/genonline_zerohour@2026.12.0.gpk",
+      "sha256": "1362feb0db0c8fa35ea656ac803f34569e0a0f9a3dd0af479c0e0bb098fe2a40",
+      "size": 18013695
+    },
+    {
+      "path": "genonline_zerohour",
+      "sha256": "afefccd98f32014c6488262c6b05c8005d109bfb5b7cc34b7f40d55c6a382488",
+      "size": 40810640,
+      "executable": true
+    },
+    {
+      "path": "libSDL3.0.dylib",
+      "sha256": "7df74357fab74684d5c0e825794f33f1667136f524095bd66c434ae136b434b2",
+      "size": 3283328,
+      "executable": true
+    },
+    {
+      "path": "plugins/genonline_eos/genonline_eos.dylib",
+      "sha256": "ba8cbfe55e2c589ec33b2034c383c3fc6c1e4ca3275b049c0d6b9d951a51e4d8",
+      "size": 195840,
+      "executable": true
+    },
+    {
+      "path": "plugins/genonline_eos/libEOSSDK-Mac-Shipping.dylib",
+      "sha256": "20e4cedc95c92bede6907844ba7e9a602625b8a6dde789b8ed82a48ae538da86",
+      "size": 48023216
+    },
+    {
+      "path": "plugins/genonline_eos/plugin.manifest",
+      "sha256": "e6599c8f23022065b22b85d118f649fbcd54693c8ff373c951b92c609b6242a4",
+      "size": 336
+    },
+    {
+      "path": "plugins/genonline_eos/plugin.manifest.minisig",
+      "sha256": "8c2e2ea09dcacf2485f18d844568899ea65254b0996f63d6be6e6d9f21e1c834",
+      "size": 310
+    },
+    {
+      "path": "start_protected_game.app/Contents/Info.plist",
+      "sha256": "d0ba2dc58ba367d498be75053e826e6f4982e6fb5e2dcf858364d4c2ca549741",
+      "size": 854,
+      "executable": true
+    },
+    {
+      "path": "start_protected_game.app/Contents/MacOS/start_protected_game",
+      "sha256": "87451f65defd5f7b93c19ee6f5d1daee125e23f1361b24efcc703915d6cb068e",
+      "size": 6755872,
+      "executable": true
+    },
+    {
+      "path": "start_protected_game.app/Contents/Resources/AntiCheatIcon.icns",
+      "sha256": "327f829ede22c790cbf2665b2883fd97d58a77a7f6c7bcda9c5e068e130d517b",
+      "size": 386059
+    },
+    {
+      "path": "start_protected_game.app/Contents/_CodeSignature/CodeResources",
+      "sha256": "108a2ae1d5d987468be39d9d1c43d5ab72057ff85c3aebb9ebe7bfaa9a4d3b00",
+      "size": 2458
+    }
+  ]
+}
